@@ -166,7 +166,7 @@
       ["Concentração mínima (qtd)", 3, "R8: mínimo de relações pendentes"],
       ["Amostra mínima", 5, "Abaixo disso, métricas de fluxo avisam amostra pequena"],
       ["Ritmo mínimo (%)", 80, "R10: ritmo observado vs necessário"],
-      ["Feriados", "2026-11-20;2026-12-25", "Datas AAAA-MM-DD separadas por ; (excluídas dos dias úteis)"],
+      ["Feriados", "2026-11-20;2026-12-25;2027-01-01", "Datas AAAA-MM-DD separadas por ; (excluídas dos dias úteis)"],
       ["URL base Work Item", "", "Ex.: https://dev.azure.com/ORG/PROJETO/_workitems/edit (vazio = derivada do link da sprint)"],
       ["Severidade R1", "Alto", "Crítico, Alto, Médio, Baixo ou Informativo"],
       ["Severidade R2", "Médio", "Crítico, Alto, Médio, Baixo ou Informativo"],
