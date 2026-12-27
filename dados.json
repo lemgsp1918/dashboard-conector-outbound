@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-27T10:22:13-03:00",
+  "atualizado_em": "2026-12-27T10:46:52-03:00",
   "origem": "Azure DevOps (4TAX-OUTBOUND, Conector A1)",
   "nao_atualizados": [],
   "features_descartadas": [4509],
@@ -196,10 +196,10 @@
     ],
     "Capacidade": [
       ["Pessoa", "Dedicação (%)", "Dias de Ausência"],
-      ["Fabio Sampaio", 100, 0],
-      ["Mateus Saturnino", 100, 0],
-      ["Luis Braga", 0, 0],
-      ["Italo Santos", 0, 0]
+      ["Douglas Januário", 16.67, 0],
+      ["Fabio Sampaio", 116.67, 0],
+      ["Italo Santos", 50, 0],
+      ["Mateus Saturnino", 116.67, 0]
     ],
     "Alertas_Status": [
       ["Chave", "Status", "Observação", "Responsável", "Data"],
