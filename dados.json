@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-28T13:41:22-03:00",
+  "atualizado_em": "2026-12-28T14:30:05-03:00",
   "origem": "Azure DevOps (4TAX-OUTBOUND, Conector A1)",
   "nao_atualizados": [],
   "features_descartadas": [4509, 4582],
@@ -17,15 +17,15 @@
       ["Dia Atual", 6, "Dia corrido dentro da sprint"],
       ["Total de Dias", 7, "Duração total da sprint em dias úteis/corridos"],
       ["Impedimentos (qtd.)", 0, "Total de impedimentos ativos"],
-      ["A Fazer (qtd.)", 7, "Itens no status To Do"],
-      ["Em Andamento (qtd.)", 3, "Itens em progresso"],
+      ["A Fazer (qtd.)", 6, "Itens no status To Do"],
+      ["Em Andamento (qtd.)", 4, "Itens em progresso"],
       ["Concluído (qtd.)", 14, "Itens finalizados na sprint"],
       ["Horas Trabalhadas", 41, "Horas apontadas até o momento"],
       ["Horas Planejadas", 38, "Capacidade planejada da sprint"],
       ["% Tempo Decorrido", "85,7%", "Calculado automaticamente"],
       ["Total de Itens", 24, "Soma automática"],
-      ["% A Fazer", "29,2%", "Calculado automaticamente"],
-      ["% Em Andamento", "12,5%", "Calculado automaticamente"],
+      ["% A Fazer", "25,0%", "Calculado automaticamente"],
+      ["% Em Andamento", "16,7%", "Calculado automaticamente"],
       ["% Concluído", "58,3%", "Calculado automaticamente"],
       ["% Horas Utilizadas", "107,9%", "Calculado automaticamente"]
     ],
@@ -48,7 +48,7 @@
       ["VOUT.26.11.1", 77, 186.6, 0, 11.7, 198.3, "258%"],
       ["VOUT.26.11.2", 274.5, 220.1, 0, 33, 253.1, "92%"],
       ["VOUT.26.12.1", 28, 1, 0, 0, 1, "4%"],
-      ["VOUT.26.12.2", 38, 41, 0, 0, 41, "108%"]
+      ["VOUT.26.12.2", 38, 41, 0, 4, 45, "118%"]
     ],
     "CycleTime": [
       ["Sprint", "Cycle Time (dias)"],
@@ -142,8 +142,8 @@
       [4373, "Adequação do retorno de recepcaoEvento", "Task", "Done", "Mateus Saturnino", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4372, 3.0, 3.0, "", "", "2026-12-16 11:47", "2026-12-18 11:12", "2026-12-21 17:51", "2026-12-17", "2026-12-21 17:51", "", "", "2026-12-21 17:51", "", "", ""],
       [4434, "NFABI - Tela Eventos", "Bug ABAP", "Em andamento", "Fabio Sampaio", "OUTBOUND\\Conector A1", "VOUT.26.12.2", "", "", "", "", "", "2026-12-17 10:28", "2026-12-21 13:28", "", "2026-12-17", "2026-12-21 13:28", "", "", "2026-12-21 13:28", 285695689.0, "", ""],
       [4455, "NFABI - Gravação dados eventos", "Bug ABAP", "Em andamento", "Fabio Sampaio", "OUTBOUND\\Conector A1", "VOUT.26.12.2", "", "", "", "", "", "2026-12-17 15:04", "2026-12-21 13:28", "", "2026-12-17", "2026-12-21 13:28", "", "", "2026-12-21 13:28", 285678787.0, "", ""],
-      [4475, "NFABI - Evento Pagamento - Ajustes", "Task", "Done", "Fabio Sampaio", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4434, 6.0, 6.0, "", "", "2026-12-21 09:22", "2026-12-21 09:58", "2026-12-28 12:27", "2026-12-21", "2026-12-28 12:27", "", "", "2026-12-28 12:27", "", "", ""],
-      [4476, "NFABI - Gravação dados eventos - Análise", "Task", "Done", "Fabio Sampaio", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4455, 6.0, 6.0, "", "", "2026-12-21 09:22", "2026-12-21 09:58", "2026-12-28 12:27", "2026-12-21", "2026-12-28 12:27", "", "", "2026-12-28 12:27", "", "", ""],
+      [4475, "NFABI - Evento Pagamento - Ajustes", "Task", "Done", "Fabio Sampaio", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4434, 6.0, 6.0, "", "", "2026-12-21 09:22", "2026-12-21 09:58", "2026-12-28 12:27", "2026-12-21", "2026-12-28 14:27", "", "", "2026-12-28 12:27", "", "", ""],
+      [4476, "NFABI - Gravação dados eventos - Análise", "Task", "Done", "Fabio Sampaio", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4455, 6.0, 6.0, "", "", "2026-12-21 09:22", "2026-12-21 09:58", "2026-12-28 12:27", "2026-12-21", "2026-12-28 14:27", "", "", "2026-12-28 12:27", "", "", ""],
       [4489, "Mapeamento do campo cMotivoEmisTI", "Product Backlog Item", "Desenvolvimento", "Milena Ciribele", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 2254, "", "", "", "", "2026-12-21 13:58", "", "", "2026-12-21", "2026-12-21 14:00", "", "Entrega Técnica HMG", "2026-12-21 13:58", "", "", ""],
       [4490, "Mapear cMotivoEmisTI no conector ABAP", "Task", "Done", "Fabio Sampaio", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4489, 6.0, "", "", "", "2026-12-21 13:58", "2026-12-23 08:21", "2026-12-23 15:48", "2026-12-21", "2026-12-23 15:48", "", "", "2026-12-23 15:48", "", "", ""],
       [4508, "Análise técnica — NFSe em processo [cliente]", "Task", "To Do", "Fabio Sampaio", "OUTBOUND\\Conector A1", "VOUT.26.12.2", "", 6.0, "", 6.0, "", "2026-12-22 10:12", "", "", "2026-12-22", "2026-12-22 10:12", "", "", "2026-12-22 10:12", "", "", ""],
@@ -153,7 +153,7 @@
       [4557, "NFABI - APPLY_RULES", "Bug ABAP", "Done", "", "OUTBOUND\\Conector A1", "VOUT.26.12.2", "", "", "", "", "", "2026-12-22 18:07", "", "2026-12-22 18:07", "2026-12-22", "2026-12-22 18:07", "", "", "2026-12-22 18:07", 285644984.0, "", ""],
       [4558, "NFABI", "Bug ABAP", "Done", "", "OUTBOUND\\Conector A1", "VOUT.26.12.2", "", "", "", "", "", "2026-12-22 18:08", "", "2026-12-22 18:08", "2026-12-22", "2026-12-22 18:08", "", "", "2026-12-22 18:08", 285628083.0, "", ""],
       [4583, "[Melhoria ABAP] Alterar descrição do botão do evento 112110", "Product Backlog Item", "Desenvolvimento", "Milena Ciribele", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4582, "", "", "", "", "2026-12-28 12:27", "2026-12-28 12:28", "", "2026-12-28", "2026-12-28 12:28", "", "Entrega Técnica HMG", "2026-12-28 12:28", "", "", ""],
-      [4584, "Análise Técnica", "Task", "To Do", "Mateus Saturnino", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4583, 4.0, "", 4.0, "", "2026-12-28 12:27", "", "", "2026-12-28", "2026-12-28 12:28", "", "", "2026-12-28 12:27", "", "", ""]
+      [4584, "Análise Técnica", "Task", "Em andamento", "Mateus Saturnino", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4583, 4.0, "", 4.0, "", "2026-12-28 12:27", "2026-12-28 13:43", "", "2026-12-28", "2026-12-28 13:43", "", "", "2026-12-28 13:43", "", "", ""]
     ],
     "Dependencias": [
       ["ID A", "Relação", "ID B"]
