@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-29T09:30:07-03:00",
+  "atualizado_em": "2026-12-29T10:30:05-03:00",
   "origem": "Azure DevOps (4TAX-OUTBOUND, Conector A1)",
   "nao_atualizados": [],
   "features_descartadas": [4509, 4582],
@@ -18,16 +18,16 @@
       ["Total de Dias", 7, "Duração total da sprint em dias úteis/corridos"],
       ["Impedimentos (qtd.)", 0, "Total de impedimentos ativos"],
       ["A Fazer (qtd.)", 6, "Itens no status To Do"],
-      ["Em Andamento (qtd.)", 6, "Itens em progresso"],
-      ["Concluído (qtd.)", 14, "Itens finalizados na sprint"],
-      ["Horas Trabalhadas", 41, "Horas apontadas até o momento"],
+      ["Em Andamento (qtd.)", 5, "Itens em progresso"],
+      ["Concluído (qtd.)", 15, "Itens finalizados na sprint"],
+      ["Horas Trabalhadas", 45, "Horas apontadas até o momento"],
       ["Horas Planejadas", 38, "Capacidade planejada da sprint"],
       ["% Tempo Decorrido", "100,0%", "Calculado automaticamente"],
       ["Total de Itens", 26, "Soma automática"],
       ["% A Fazer", "23,1%", "Calculado automaticamente"],
-      ["% Em Andamento", "23,1%", "Calculado automaticamente"],
-      ["% Concluído", "53,8%", "Calculado automaticamente"],
-      ["% Horas Utilizadas", "107,9%", "Calculado automaticamente"]
+      ["% Em Andamento", "19,2%", "Calculado automaticamente"],
+      ["% Concluído", "57,7%", "Calculado automaticamente"],
+      ["% Horas Utilizadas", "118,4%", "Calculado automaticamente"]
     ],
     "Impedimentos": [
       ["Nome do Impedimento", "Item / Contexto Relacionado", "Dias Bloqueado"]
@@ -40,7 +40,7 @@
       ["D4", 19.0, 36, 17],
       ["D5", 12.7, 24, 11.3],
       ["D6", 6.3, 16, 9.7],
-      ["D7", 0.0, 16, 16]
+      ["D7", 0.0, 12, 12]
     ],
     "Velocity": [
       ["Sprint", "Planejado", "Concluído", "Concluído c/ Atraso", "Incompleto", "Total Entregue", "% Entrega"],
@@ -48,7 +48,7 @@
       ["VOUT.26.11.1", 77, 186.6, 0, 11.7, 198.3, "258%"],
       ["VOUT.26.11.2", 274.5, 220.1, 0, 33, 253.1, "92%"],
       ["VOUT.26.12.1", 28, 1, 0, 0, 1, "4%"],
-      ["VOUT.26.12.2", 38, 41, 0, 4, 45, "118%"]
+      ["VOUT.26.12.2", 38, 45, 0, 0, 45, "118%"]
     ],
     "CycleTime": [
       ["Sprint", "Cycle Time (dias)"],
@@ -153,9 +153,9 @@
       [4557, "NFABI - APPLY_RULES", "Bug ABAP", "Done", "", "OUTBOUND\\Conector A1", "VOUT.26.12.2", "", "", "", "", "", "2026-12-22 18:07", "", "2026-12-22 18:07", "2026-12-22", "2026-12-22 18:07", "", "", "2026-12-22 18:07", 285644984.0, "", ""],
       [4558, "NFABI", "Bug ABAP", "Done", "", "OUTBOUND\\Conector A1", "VOUT.26.12.2", "", "", "", "", "", "2026-12-22 18:08", "", "2026-12-22 18:08", "2026-12-22", "2026-12-22 18:08", "", "", "2026-12-22 18:08", 285628083.0, "", ""],
       [4583, "[Melhoria ABAP] Alterar descrição do botão do evento 112110", "Product Backlog Item", "Desenvolvimento", "Milena Ciribele", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4582, "", "", "", "", "2026-12-28 12:27", "2026-12-28 12:28", "", "2026-12-28", "2026-12-28 12:28", "", "Entrega Técnica HMG", "2026-12-28 12:28", "", "", ""],
-      [4584, "Análise Técnica", "Task", "Em andamento", "Mateus Saturnino", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4583, 4.0, "", 4.0, "", "2026-12-28 12:27", "2026-12-28 13:43", "", "2026-12-28", "2026-12-28 13:43", "", "", "2026-12-28 13:43", "", "", ""],
-      [4587, "NFABI - Ajustar limpeza dos totais no APPLY_RULES", "Task", "Em andamento", "Fabio Sampaio", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4181, "", "", "", "", "2026-12-28 15:18", "2026-12-28 15:20", "", "2026-12-28", "2026-12-28 15:20", "", "", "2026-12-28 15:20", "", "", ""],
-      [4588, "NFABI - Buscar parceiros na ordem de venda", "Task", "Em andamento", "Fabio Sampaio", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4554, "", "", "", "", "2026-12-28 15:18", "2026-12-28 15:20", "", "2026-12-28", "2026-12-28 15:20", "", "", "2026-12-28 15:20", "", "", ""]
+      [4584, "Análise Técnica", "Task", "Done", "Mateus Saturnino", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4583, 4.0, 4.0, "", "", "2026-12-28 12:27", "2026-12-28 13:43", "2026-12-29 10:11", "2026-12-28", "2026-12-29 10:17", "", "", "2026-12-29 10:11", "", "", ""],
+      [4587, "NFABI - Ajustar limpeza dos totais no APPLY_RULES", "Task", "Em andamento", "Fabio Sampaio", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4181, "", "", "", "", "2026-12-28 15:18", "2026-12-28 15:20", "", "2026-12-28", "2026-12-29 10:28", "", "", "2026-12-28 15:20", "", "", ""],
+      [4588, "NFABI - Buscar parceiros na ordem de venda", "Task", "Em andamento", "Fabio Sampaio", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4554, "", "", "", "", "2026-12-28 15:18", "2026-12-28 15:20", "", "2026-12-28", "2026-12-29 10:28", "", "", "2026-12-28 15:20", "", "", ""]
     ],
     "Dependencias": [
       ["ID A", "Relação", "ID B"]
@@ -166,7 +166,7 @@
       ["2026-12-22", "VOUT.26.12.2", 68, 29, 36, 10, 1],
       ["2026-12-23", "VOUT.26.12.2", 68, 35, 24, 10, 1],
       ["2026-12-28", "VOUT.26.12.2", 72, 41, 16, 11, 1],
-      ["2026-12-29", "VOUT.26.12.2", 72, 41, 16, 11, 1]
+      ["2026-12-29", "VOUT.26.12.2", 72, 45, 12, 11, 1]
     ],
     "Config": [
       ["Parâmetro", "Valor", "Observação"],
