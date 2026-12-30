@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-30T16:30:07-03:00",
+  "atualizado_em": "2026-12-30T17:03:30-03:00",
   "origem": "Azure DevOps (4TAX-OUTBOUND, Conector A1)",
   "nao_atualizados": [],
   "features_descartadas": [4509, 4582],
@@ -205,6 +205,14 @@
     "Alertas_Status": [
       ["Chave", "Status", "Observação", "Responsável", "Data"],
       ["R4|(sem responsável)", "aberto", "", "", "2026-10-23"]
+    ],
+    "Fluxo": [
+      ["ID", "Última Movimentação", "Tipo da Movimentação", "Impedido Desde", "Impedimento Retirado Em", "Motivo", "Comentário no Impedimento", "Cita Pessoa", "Cita Data", "Triagem LT Em", "Escalado Head Em", "Revisor", "Leitura"],
+      [4088, "2026-12-21 13:28", "Mudança de estado", "", "", "", "Não", "Não", "Não", "", "", "", "OK"],
+      [4181, "2026-12-29 16:30", "Mudança de estado", "", "", "", "Não", "Não", "Não", "", "", "", "OK"],
+      [4434, "2026-12-29 16:30", "Mudança de estado", "", "", "", "Não", "Não", "Não", "", "", "", "OK"],
+      [4455, "2026-12-29 16:30", "Mudança de estado", "", "", "", "Não", "Não", "Não", "", "", "", "OK"],
+      [4554, "2026-12-29 16:30", "Mudança de estado", "", "", "", "Não", "Não", "Não", "", "", "", "OK"]
     ]
   }
 }
