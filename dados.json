@@ -1,46 +1,46 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-30T17:03:30-03:00",
+  "atualizado_em": "2026-12-31T10:29:44-03:00",
   "origem": "Azure DevOps (4TAX-OUTBOUND, Conector A1)",
   "nao_atualizados": [],
-  "features_descartadas": [4509, 4582],
+  "features_descartadas": [],
   "estados_sem_grupo": [],
   "impedidos_desde": {},
-  "folgas_time": ["2026-12-24"],
+  "folgas_time": ["2026-12-24", "2026-12-31"],
   "abas": {
     "Sprint": [
       ["Campo", "Valor", "Observação"],
-      ["Nome da Sprint", "VOUT.26.12.2", "Ex.: VFC.26.8.2"],
-      ["Link Azure DevOps", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_sprints/taskboard/Conector%20A1%20-%20Outbound%20Cloud%20Product/4TAX-OUTBOUND/Conector%20A1/VOUT.26.12.2", "URL do board da sprint"],
-      ["Data Início", "2026-12-17", "AAAA-MM-DD"],
-      ["Data Fim", "2026-12-29", "AAAA-MM-DD"],
-      ["Dia Atual", 7, "Dia corrido dentro da sprint"],
+      ["Nome da Sprint", "VOUT.27.1.1", "Ex.: VFC.26.8.2"],
+      ["Link Azure DevOps", "https://dev.azure.com/4TAX-OUTBOUND/4TAX-OUTBOUND/_sprints/taskboard/Conector%20A1%20-%20Outbound%20Cloud%20Product/4TAX-OUTBOUND/Conector%20A1/VOUT.27.1.1", "URL do board da sprint"],
+      ["Data Início", "2026-12-31", "AAAA-MM-DD"],
+      ["Data Fim", "2027-01-12", "AAAA-MM-DD"],
+      ["Dia Atual", 0, "Dia corrido dentro da sprint"],
       ["Total de Dias", 7, "Duração total da sprint em dias úteis/corridos"],
       ["Impedimentos (qtd.)", 0, "Total de impedimentos ativos"],
-      ["A Fazer (qtd.)", 0, "Itens no status To Do"],
-      ["Em Andamento (qtd.)", 5, "Itens em progresso"],
-      ["Concluído (qtd.)", 17, "Itens finalizados na sprint"],
-      ["Horas Trabalhadas", 45, "Horas apontadas até o momento"],
-      ["Horas Planejadas", 38, "Capacidade planejada da sprint"],
-      ["% Tempo Decorrido", "100,0%", "Calculado automaticamente"],
-      ["Total de Itens", 22, "Soma automática"],
-      ["% A Fazer", "0,0%", "Calculado automaticamente"],
-      ["% Em Andamento", "22,7%", "Calculado automaticamente"],
-      ["% Concluído", "77,3%", "Calculado automaticamente"],
-      ["% Horas Utilizadas", "118,4%", "Calculado automaticamente"]
+      ["A Fazer (qtd.)", 3, "Itens no status To Do"],
+      ["Em Andamento (qtd.)", 0, "Itens em progresso"],
+      ["Concluído (qtd.)", 1, "Itens finalizados na sprint"],
+      ["Horas Trabalhadas", 0, "Horas apontadas até o momento"],
+      ["Horas Planejadas", 12, "Capacidade planejada da sprint"],
+      ["% Tempo Decorrido", "0,0%", "Calculado automaticamente"],
+      ["Total de Itens", 4, "Soma automática"],
+      ["% A Fazer", "75,0%", "Calculado automaticamente"],
+      ["% Em Andamento", "0,0%", "Calculado automaticamente"],
+      ["% Concluído", "25,0%", "Calculado automaticamente"],
+      ["% Horas Utilizadas", "0,0%", "Calculado automaticamente"]
     ],
     "Impedimentos": [
       ["Nome do Impedimento", "Item / Contexto Relacionado", "Dias Bloqueado"]
     ],
     "Burndown": [
       ["Dia", "Esforço Ideal (horas)", "Esforço Real (horas)", "Desvio (Real - Ideal)"],
-      ["D1", 38, 33, -5],
-      ["D2", 31.7, "", ""],
-      ["D3", 25.3, "", ""],
-      ["D4", 19.0, 36, 17],
-      ["D5", 12.7, 24, 11.3],
-      ["D6", 6.3, 16, 9.7],
-      ["D7", 0.0, 0, 0]
+      ["D1", "", "", ""],
+      ["D2", "", "", ""],
+      ["D3", "", "", ""],
+      ["D4", "", "", ""],
+      ["D5", "", "", ""],
+      ["D6", "", "", ""],
+      ["D7", "", "", ""]
     ],
     "Velocity": [
       ["Sprint", "Planejado", "Concluído", "Concluído c/ Atraso", "Incompleto", "Total Entregue", "% Entrega"],
@@ -48,7 +48,8 @@
       ["VOUT.26.11.1", 77, 186.6, 0, 11.7, 198.3, "258%"],
       ["VOUT.26.11.2", 274.5, 220.1, 0, 33, 253.1, "92%"],
       ["VOUT.26.12.1", 28, 1, 0, 0, 1, "4%"],
-      ["VOUT.26.12.2", 38, 45, 0, 0, 45, "118%"]
+      ["VOUT.26.12.2", 38, 45, 0, 0, 45, "118%"],
+      ["VOUT.27.1.1", 12, 0, 0, 0, 0, "0%"]
     ],
     "CycleTime": [
       ["Sprint", "Cycle Time (dias)"],
@@ -119,37 +120,12 @@
     ],
     "Itens": [
       ["ID", "Título", "Tipo", "Estado", "Responsável", "Equipe", "Sprint", "ID Pai", "Estimativa Original (h)", "Trabalho Concluído (h)", "Trabalho Restante (h)", "Atividade", "Data Criação", "Data Início", "Data Conclusão", "Data Entrada na Sprint", "Última Atualização", "Link", "Acordo da Sprint", "Data Mudança de Estado", "Prioridade", "Sprints Anteriores", "Motivo do Carry-over"],
-      [3920, "[AYA] Configuração de ID de Agentes", "Product Backlog Item", "Aguardando Validação HOM", "Milena Ciribele", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 3918, "", "", "", "", "2026-11-26 11:28", "2026-12-01 11:58", "", "2026-12-17", "2026-12-29 16:33", "", "", "2026-12-15 11:21", 571428570.0, "", ""],
-      [3988, "Implementar Rota Bulk NFe", "Product Backlog Item", "Aguardando Validação HOM", "Milena Ciribele", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 3987, "", "", "", "", "2026-12-01 11:33", "2026-12-01 11:35", "", "2026-12-17", "2026-12-29 16:33", "", "Entrega Técnica HMG", "2026-12-21 13:28", 1648351645.0, "", ""],
-      [3989, "Implementar Rota Bulk NFe", "Task", "Done", "Mateus Saturnino", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 3988, 12.0, 12.0, "", "", "2026-12-01 11:34", "2026-12-14 13:31", "2026-12-17 19:22", "2026-12-17", "2026-12-17 19:22", "", "", "2026-12-17 19:22", "", "", ""],
-      [4088, "Mapear Campos Totais SAP", "Bug ABAP", "Aguardando Validação HOM", "Mateus Saturnino", "OUTBOUND\\Conector A1", "VOUT.26.12.2", "", "", "", "", "", "2026-12-04 11:33", "2026-12-08 10:22", "", "2026-12-04", "2026-12-21 13:28", "", "", "2026-12-21 13:28", 285712592.0, "", ""],
-      [4157, "NT009 v1.02", "Product Backlog Item", "Aguardando Validação HOM", "Milena Ciribele", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 2254, "", "", "", "", "2026-12-08 15:07", "2026-12-08 15:08", "", "2026-12-17", "2026-12-29 16:33", "", "", "2026-12-29 16:30", "", "", ""],
-      [4181, "NFABI - Metodo APPLY_RULES", "Bug ABAP", "Aguardando Validação HOM", "Fabio Sampaio", "OUTBOUND\\Conector A1", "VOUT.26.12.2", "", "", "", "", "", "2026-12-09 10:27", "2026-12-29 16:30", "", "2026-12-17", "2026-12-29 16:30", "", "", "2026-12-29 16:30", 285595976.0, "", ""],
-      [4249, "[CTe/CTeOs]  NT 2026.004 RTC - Adequação  Valor Líquido e Totalização", "Product Backlog Item", "Aguardando Validação HOM", "Milena Ciribele", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4248, "", "", "", "", "2026-12-13 21:57", "2026-12-13 21:58", "", "2026-12-17", "2026-12-29 16:33", "", "", "2026-12-21 13:28", "", "", ""],
-      [4250, "Análise Técnica", "Task", "Done", "Fabio Sampaio", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4249, 6.0, 2.0, "", "", "2026-12-13 21:58", "2026-12-17 14:21", "2026-12-21 10:00", "2026-12-17", "2026-12-21 10:00", "", "", "2026-12-21 10:00", "", "", ""],
-      [4251, "Mapear campos Orbit", "Task", "Done", "Fabio Sampaio", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4249, 6.0, 6.0, "", "", "2026-12-13 21:58", "2026-12-17 14:21", "2026-12-21 10:00", "2026-12-17", "2026-12-21 10:00", "", "", "2026-12-21 10:00", "", "", ""],
-      [4343, "Resolução do Bug", "Task", "Done", "Mateus Saturnino", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4088, "", 6.0, "", "", "2026-12-15 11:05", "2026-12-16 10:46", "2026-12-17 17:28", "2026-12-17", "2026-12-17 17:28", "", "", "2026-12-17 17:28", "", "", ""],
-      [4346, "[AYA] Implementar limpeza periódica de solicitações", "Product Backlog Item", "Done", "Milena Ciribele", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 3841, "", "", "", "", "2026-12-15 11:25", "2026-12-15 11:26", "2026-12-16 11:36", "2026-12-17", "2026-12-16 11:36", "", "Refinamento", "2026-12-16 11:36", "", "", ""],
-      [4347, "Analisar tecnicamente a limpeza periódica de solicitações", "Task", "Done", "Fabio Sampaio", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4346, 0.0, "", "", "", "2026-12-15 11:25", "", "2026-12-16 11:36", "2026-12-17", "2026-12-16 11:36", "", "", "2026-12-16 11:36", "", "", ""],
-      [4361, "AYA: monitor DFe mantém o ícone e o último parecer gravado", "Task", "Done", "Fabio Sampaio", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 3920, 3.0, "", "", "", "2026-12-16 08:21", "2026-12-16 08:25", "2026-12-21 09:59", "2026-12-17", "2026-12-21 09:59", "", "", "2026-12-21 09:59", "", "", ""],
-      [4366, "AYA: monitor NFS-e mantém o ícone e o parecer gravado", "Task", "Done", "Fabio Sampaio", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 3920, 2.0, "", "", "", "2026-12-16 10:45", "2026-12-16 11:01", "2026-12-21 09:59", "2026-12-17", "2026-12-21 09:59", "", "", "2026-12-21 09:59", "", "", ""],
-      [4372, "Adequar retorno da recepcaoEvento ao modelo procEventoNFe", "Product Backlog Item", "Aguardando Validação HOM", "Milena Ciribele", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4252, "", "", "", "", "2026-12-16 11:47", "2026-12-16 11:51", "", "2026-12-17", "2026-12-29 16:33", "", "", "2026-12-22 11:03", "", "", ""],
-      [4373, "Adequação do retorno de recepcaoEvento", "Task", "Done", "Mateus Saturnino", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4372, 3.0, 3.0, "", "", "2026-12-16 11:47", "2026-12-18 11:12", "2026-12-21 17:51", "2026-12-17", "2026-12-21 17:51", "", "", "2026-12-21 17:51", "", "", ""],
-      [4434, "NFABI - Tela Eventos", "Bug ABAP", "Aguardando Validação HOM", "Fabio Sampaio", "OUTBOUND\\Conector A1", "VOUT.26.12.2", "", "", "", "", "", "2026-12-17 10:28", "2026-12-21 13:28", "", "2026-12-17", "2026-12-29 16:30", "", "", "2026-12-29 16:30", 285695689.0, "", ""],
-      [4455, "NFABI - Gravação dados eventos", "Bug ABAP", "Aguardando Validação HOM", "Fabio Sampaio", "OUTBOUND\\Conector A1", "VOUT.26.12.2", "", "", "", "", "", "2026-12-17 15:04", "2026-12-21 13:28", "", "2026-12-17", "2026-12-29 16:30", "", "", "2026-12-29 16:30", 285678787.0, "", ""],
-      [4475, "NFABI - Evento Pagamento - Ajustes", "Task", "Done", "Fabio Sampaio", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4434, 6.0, 6.0, "", "", "2026-12-21 09:22", "2026-12-21 09:58", "2026-12-28 12:27", "2026-12-21", "2026-12-28 14:27", "", "", "2026-12-28 12:27", "", "", ""],
-      [4476, "NFABI - Gravação dados eventos - Análise", "Task", "Done", "Fabio Sampaio", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4455, 6.0, 6.0, "", "", "2026-12-21 09:22", "2026-12-21 09:58", "2026-12-28 12:27", "2026-12-21", "2026-12-28 15:16", "", "", "2026-12-28 12:27", "", "", ""],
-      [4489, "Mapeamento do campo cMotivoEmisTI", "Product Backlog Item", "Aguardando Validação HOM", "Milena Ciribele", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 2254, "", "", "", "", "2026-12-21 13:58", "", "", "2026-12-21", "2026-12-29 16:33", "", "Entrega Técnica HMG", "2026-12-29 16:30", "", "", ""],
-      [4490, "Mapear cMotivoEmisTI no conector ABAP", "Task", "Done", "Fabio Sampaio", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4489, 6.0, "", "", "", "2026-12-21 13:58", "2026-12-23 08:21", "2026-12-23 15:48", "2026-12-21", "2026-12-23 15:48", "", "", "2026-12-23 15:48", "", "", ""],
-      [4510, "[Melhoria ABAP] - Evento NF-e para documento com origem em sistema legado", "Product Backlog Item", "Aguardando Validação HOM", "Milena Ciribele", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4509, "", "", "", "", "2026-12-22 10:16", "2026-12-22 10:17", "", "2026-12-22", "2026-12-29 16:33", "", "Entrega Técnica HMG", "2026-12-29 16:30", "", "", ""],
-      [4511, "Análise técnica — evento NF-e para documento legado", "Task", "Done", "Mateus Saturnino", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4510, 6.0, "", "", "", "2026-12-22 10:16", "2026-12-22 11:05", "2026-12-23 10:41", "2026-12-22", "2026-12-23 10:43", "", "", "2026-12-23 10:41", "", "", ""],
-      [4554, "NFABI - Busca Parceiros", "Bug ABAP", "Aguardando Validação HOM", "Fabio Sampaio", "OUTBOUND\\Conector A1", "VOUT.26.12.2", "", "", "", "", "", "2026-12-22 17:53", "2026-12-29 16:30", "", "2026-12-22", "2026-12-29 16:30", "", "", "2026-12-29 16:30", 285661885.0, "", ""],
-      [4557, "NFABI - APPLY_RULES", "Bug ABAP", "Done", "", "OUTBOUND\\Conector A1", "VOUT.26.12.2", "", "", "", "", "", "2026-12-22 18:07", "", "2026-12-22 18:07", "2026-12-22", "2026-12-22 18:07", "", "", "2026-12-22 18:07", 285644984.0, "", ""],
-      [4558, "NFABI", "Bug ABAP", "Done", "", "OUTBOUND\\Conector A1", "VOUT.26.12.2", "", "", "", "", "", "2026-12-22 18:08", "", "2026-12-22 18:08", "2026-12-22", "2026-12-22 18:08", "", "", "2026-12-22 18:08", 285628083.0, "", ""],
-      [4583, "[Melhoria ABAP] Alterar descrição do botão do evento 112110", "Product Backlog Item", "Aguardando Validação HOM", "Milena Ciribele", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4582, "", "", "", "", "2026-12-28 12:27", "2026-12-28 12:28", "", "2026-12-28", "2026-12-29 16:33", "", "Entrega Técnica HMG", "2026-12-29 16:30", "", "", ""],
-      [4584, "Análise Técnica", "Task", "Done", "Mateus Saturnino", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4583, 4.0, 4.0, "", "", "2026-12-28 12:27", "2026-12-28 13:43", "2026-12-29 10:11", "2026-12-28", "2026-12-29 10:17", "", "", "2026-12-29 10:11", "", "", ""],
-      [4587, "NFABI - Ajustar limpeza dos totais no APPLY_RULES", "Task", "Done", "Fabio Sampaio", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4181, "", "", "", "", "2026-12-28 15:18", "2026-12-28 15:20", "2026-12-29 15:48", "2026-12-28", "2026-12-29 15:48", "", "", "2026-12-29 15:48", "", "", ""],
-      [4588, "NFABI - Buscar parceiros na ordem de venda", "Task", "Done", "Fabio Sampaio", "OUTBOUND\\Conector A1", "VOUT.26.12.2", 4554, "", "", "", "", "2026-12-28 15:18", "2026-12-28 15:20", "2026-12-29 15:48", "2026-12-28", "2026-12-29 15:48", "", "", "2026-12-29 15:48", "", "", ""]
+      [3851, "[AYA] 2 - Estruturar Base de Conhecimento Técnica ABAP para o Analista de Rejeições (4TAX Resolver)", "Product Backlog Item", "Aguardando Validação HOM", "Milena Ciribele", "OUTBOUND\\Conector A1", "VOUT.27.1.1", 3841, "", "", "", "", "2026-11-24 15:13", "2026-11-27 16:13", "", "2026-12-31", "2026-12-29 16:27", "", "", "2026-12-15 11:20", 285714285.0, "", ""],
+      [3856, "Mapear os principais pontos de falha do conector", "Task", "To Do", "Milena Ciribele", "OUTBOUND\\Conector A1", "VOUT.27.1.1", 3851, "", "", "", "", "2026-11-24 15:14", "", "", "2026-12-31", "2026-12-29 16:27", "", "", "2026-11-24 15:14", "", "", ""],
+      [3940, "[Melhoria ABAP] - UTC por filial", "Product Backlog Item", "Pronta para Sprint", "Milena Ciribele", "OUTBOUND\\Conector A1", "VOUT.27.1.1", 3939, "", "", "", "", "2026-11-28 12:16", "2026-11-28 12:16", "", "2026-12-31", "2026-12-29 11:08", "", "Entrega Técnica HMG", "2026-11-28 12:16", 1428571425.0, "", ""],
+      [3942, "Análise Técnica", "Task", "To Do", "Douglas Januário", "OUTBOUND\\Conector A1", "VOUT.27.1.1", 3940, 1.0, "", 1.0, "", "2026-11-28 12:27", "", "", "2026-12-31", "2026-12-29 11:08", "", "", "2026-11-28 12:27", "", "", ""],
+      [4371, "Implementação", "Task", "To Do", "", "OUTBOUND\\Conector A1", "VOUT.27.1.1", 3940, 5.0, "", 5.0, "", "2026-12-16 11:30", "", "", "2026-12-31", "2026-12-29 11:08", "", "", "2026-12-16 11:30", "", "", ""],
+      [4508, "Análise técnica — NFSe em processo [cliente]", "Task", "Done", "Fabio Sampaio", "OUTBOUND\\Conector A1", "VOUT.27.1.1", "", 6.0, "", "", "", "2026-12-22 10:12", "", "2026-12-29 16:50", "2026-12-31", "2026-12-29 16:50", "", "", "2026-12-29 16:50", "", "", ""]
     ],
     "Dependencias": [
       ["ID A", "Relação", "ID B"]
@@ -165,8 +141,8 @@
     "Config": [
       ["Parâmetro", "Valor", "Observação"],
       ["Data de referência", "", "Data usada nos cálculos (vazio = hoje). Útil para fechar a Review de uma sprint passada."],
-      ["Data início da sprint", "2026-12-17", "AAAA-MM-DD (se vazio, usa a aba Sprint)"],
-      ["Data fim da sprint", "2026-12-29", "AAAA-MM-DD (se vazio, usa a aba Sprint)"],
+      ["Data início da sprint", "2026-12-31", "AAAA-MM-DD (se vazio, usa a aba Sprint)"],
+      ["Data fim da sprint", "2027-01-12", "AAAA-MM-DD (se vazio, usa a aba Sprint)"],
       ["Estados concluídos", "done, closed, concluido, concluida, fechado, finalizado", "Separe por vírgula. Estados que significam \"pronto\"."],
       ["Estados em andamento", "active, in progress, em andamento, em testes técnicos, revisão técnica, doing, em desenvolvimento, em teste, resolved, desenvolvimento, em elaboração tdd, revisão/teste, em análise, aguardando validação hom, aguardando aprovação prd", "Separe por vírgula."],
       ["Estados não iniciados", "new, to do, todo, a fazer, approved, committed, proposed, aberto, análise/refinamento, pronta para sprint", "Separe por vírgula."],
@@ -182,7 +158,7 @@
       ["Concentração mínima (qtd)", 3, "R8: mínimo de relações pendentes"],
       ["Amostra mínima", 5, "Abaixo disso, métricas de fluxo avisam amostra pequena"],
       ["Ritmo mínimo (%)", 80, "R10: ritmo observado vs necessário"],
-      ["Feriados", "2026-11-20;2026-12-24;2026-12-25;2027-01-01", "Datas AAAA-MM-DD separadas por ; (excluídas dos dias úteis)"],
+      ["Feriados", "2026-11-20;2026-12-24;2026-12-25;2026-12-31;2027-01-01", "Datas AAAA-MM-DD separadas por ; (excluídas dos dias úteis)"],
       ["URL base Work Item", "", "Ex.: https://dev.azure.com/ORG/PROJETO/_workitems/edit (vazio = derivada do link da sprint)"],
       ["Severidade R1", "Alto", "Crítico, Alto, Médio, Baixo ou Informativo"],
       ["Severidade R2", "Médio", "Crítico, Alto, Médio, Baixo ou Informativo"],
@@ -207,12 +183,7 @@
       ["R4|(sem responsável)", "aberto", "", "", "2026-10-23"]
     ],
     "Fluxo": [
-      ["ID", "Última Movimentação", "Tipo da Movimentação", "Impedido Desde", "Impedimento Retirado Em", "Motivo", "Comentário no Impedimento", "Cita Pessoa", "Cita Data", "Triagem LT Em", "Escalado Head Em", "Revisor", "Leitura"],
-      [4088, "2026-12-21 13:28", "Mudança de estado", "", "", "", "Não", "Não", "Não", "", "", "", "OK"],
-      [4181, "2026-12-29 16:30", "Mudança de estado", "", "", "", "Não", "Não", "Não", "", "", "", "OK"],
-      [4434, "2026-12-29 16:30", "Mudança de estado", "", "", "", "Não", "Não", "Não", "", "", "", "OK"],
-      [4455, "2026-12-29 16:30", "Mudança de estado", "", "", "", "Não", "Não", "Não", "", "", "", "OK"],
-      [4554, "2026-12-29 16:30", "Mudança de estado", "", "", "", "Não", "Não", "Não", "", "", "", "OK"]
+      ["ID", "Última Movimentação", "Tipo da Movimentação", "Impedido Desde", "Impedimento Retirado Em", "Motivo", "Comentário no Impedimento", "Cita Pessoa", "Cita Data", "Triagem LT Em", "Escalado Head Em", "Revisor", "Leitura"]
     ]
   }
 }
